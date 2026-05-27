@@ -1,0 +1,213 @@
+# Portafolio Personal - Camilo Hernández
+
+## Descripción del proyecto
+
+Este proyecto consiste en el desarrollo de mi portafolio web personal, creado con el objetivo de presentar mi perfil como desarrollador Full-Stack Junior, mostrar mis habilidades técnicas y compartir los proyectos que he realizado durante mi proceso de formación.
+
+El portafolio fue diseñado con una interfaz moderna, limpia y profesional, enfocada en transmitir organización, claridad visual y una buena experiencia de usuario en diferentes tamaños de pantalla.
+
+Actualmente el proyecto se encuentra desarrollado para:
+
+- Desktop (1440px)
+- Tablet (768px)
+- Mobile (320px)
+
+Próximamente será adaptado para dispositivos móviles.
+
+---
+
+# Objetivos del portafolio
+
+Este portafolio tiene como finalidad:
+
+- Presentar mi perfil profesional
+- Mostrar mis habilidades y herramientas
+- Compartir proyectos desarrollados
+- Tener una presencia profesional en la web
+- Mejorar mis habilidades en desarrollo frontend
+- Aplicar buenas prácticas de HTML y CSS
+- Implementar diseño responsive
+
+---
+
+# Tecnologías utilizadas
+
+Las tecnologías utilizadas en este proyecto son:
+
+- HTML5
+- CSS3
+- JavaScript
+- Git
+- GitHub
+- Figma
+
+---
+
+# Estructura del proyecto
+
+```bash
+📁 proyecto
+ ├── 📁 img
+ ├── 📁 fonts
+ ├── 📁 styles
+ │    ├── normalize.css
+ │    └── Index.css
+ ├── index.html
+ └── README.md
+```
+
+---
+
+# Diseño y organización
+
+El proyecto fue estructurado utilizando etiquetas semánticas para mantener un código más organizado y fácil de mantener.
+
+Se utilizaron:
+
+- `main`
+- `section`
+- `footer`
+
+También se trabajó con:
+
+- CSS Grid
+- Flexbox
+- Media Queries
+
+---
+
+# Secciones principales del portafolio
+
+## Información personal
+
+La sección principal incluye:
+
+- fotografía profesional
+- nombre destacado
+- descripción profesional
+- resumen sobre mi perfil
+- enlaces de contacto
+
+---
+
+## Habilidades y herramientas
+
+En esta sección se muestran las tecnologías y herramientas utilizadas durante el proceso de aprendizaje y desarrollo de proyectos.
+
+Entre ellas:
+
+- HTML
+- CSS
+- JavaScript
+- Git
+- GitHub
+- ChatGPT
+
+---
+
+## Proyectos destacados
+
+La sección de proyectos fue creada para mostrar algunos trabajos desarrollados durante el proceso de formación.
+
+Cada tarjeta de proyecto incluye:
+
+- imagen del proyecto
+- descripción
+- demo en vivo
+- enlace al repositorio
+
+El objetivo es demostrar habilidades en:
+
+- maquetación web
+- diseño responsivo
+- organización visual
+- estructura semántica
+- buenas prácticas de desarrollo
+
+---
+
+# Diseño responsive
+
+El proyecto está siendo adaptado para diferentes tamaños de pantalla.
+
+## Desktop
+
+Diseño principal trabajado para resolución de 1440px.
+
+## Tablet (768px)
+
+Para la versión tablet se realizaron ajustes como:
+
+- márgenes laterales de 40px
+- reorganización con CSS Grid
+- alineación de texto e imagen
+- adaptación de proyectos
+- reorganización del footer
+
+---
+
+# Problema importante solucionado
+
+Durante el desarrollo responsive surgió un problema relacionado con la alineación de la fotografía principal.
+
+Inicialmente se utilizaba:
+
+```css
+grid-template-columns: 1fr 1fr;
+```
+
+Esto provocaba que el Grid distribuyera el espacio automáticamente, generando problemas de alineación y haciendo que la fotografía no respetara correctamente los márgenes.
+
+La solución fue utilizar medidas fijas:
+
+```css
+grid-template-columns: 452px 216px;
+```
+
+Gracias a esto se logró:
+
+- respetar márgenes de 40px
+- mantener alineación correcta
+- evitar desbordamientos
+- conservar el diseño original del mockup
+
+---
+
+# Tipografías utilizadas
+
+## Open Sans Bold
+
+Utilizada para:
+
+- párrafos
+- descripciones
+- textos generales
+
+## Archivo Black
+
+Utilizada para:
+
+- títulos principales
+- encabezados
+
+---
+
+# Próximo paso
+
+El siguiente objetivo del proyecto es desarrollar completamente la versión mobile.
+
+Actualmente el diseño móvil se encuentra en proceso de desarrollo y será optimizado para mejorar:
+
+- distribución vertical
+- tamaños de texto
+- separación de elementos
+- tarjetas de proyectos
+- navegación visual
+- experiencia responsive
+
+---
+
+# Autor
+
+Camilo Hernández  
+Desarrollador Full-Stack Junior
